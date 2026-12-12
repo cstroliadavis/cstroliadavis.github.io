@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Office Views — Backgrounds</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="ov-header">
+      <div class="ov-header-inner">
+        <div class="ov-title-row">
+          <a id="back-link" class="ov-back-btn" href="#" hidden>&larr; All Backdrops</a>
+          <h1 id="page-title" class="ov-title">Office Views</h1>
+          <span id="page-stats" class="ov-stats"></span>
+        </div>
+        <div id="toolbar" class="ov-toolbar">
+          <input
+            id="search-input"
+            class="ov-search"
+            type="search"
+            placeholder="Filter backdrops..."
+            aria-label="Filter backdrops"
+          />
+          <button id="videos-toggle" class="ov-filter-btn" type="button" aria-pressed="false">
+            With Video Loops
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app-root" class="ov-main" aria-live="polite">
+      <p class="ov-status">Loading backgrounds&hellip;</p>
+    </main>
+
+    <dialog id="preview-dialog" class="ov-dialog" aria-label="Media preview">
+      <div class="ov-dialog-bar">
+        <span id="dialog-title" class="ov-dialog-title"></span>
+        <div class="ov-dialog-actions">
+          <a id="dialog-download" class="ov-btn ov-btn-primary" href="#" download>Download</a>
+          <button id="dialog-close" class="ov-btn" type="button">Close</button>
+        </div>
+      </div>
+      <div id="dialog-body" class="ov-dialog-body"></div>
+    </dialog>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
