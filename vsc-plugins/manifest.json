@@ -1,0 +1,26 @@
+{
+  "pluginCount": 1,
+  "updatedAt": "2026-12-14",
+  "plugins": [
+    {
+      "id": "dv-plugin-sync",
+      "name": "Dataverse Plugin Sync",
+      "publisher": "strolia-davis",
+      "version": "0.1.0",
+      "vscodeEngine": "^1.95.0",
+      "updatedAt": "2026-12-13",
+      "description": "Declarative YAML/JSON plugin registration, dry-run Diff & Apply, and safe DLL/NuPkg updates for Microsoft Dataverse.",
+      "tags": ["Dataverse", "Power Platform", "YAML", "JSON"],
+      "vsix": {
+        "filename": "dv-plugin-sync-0.1.0.vsix",
+        "sizeBytes": 59535,
+        "src": "packages/dv-plugin-sync-0.1.0.vsix"
+      },
+      "zip": {
+        "filename": "dv-plugin-sync-0.1.0.zip",
+        "sizeBytes": 58888,
+        "src": "packages/dv-plugin-sync-0.1.0.zip"
+      }
+    }
+  ]
+}
