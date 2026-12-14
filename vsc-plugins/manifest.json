@@ -1,5 +1,5 @@
 {
-  "pluginCount": 1,
+  "pluginCount": 2,
   "updatedAt": "2026-12-14",
   "plugins": [
     {
@@ -20,6 +20,26 @@
         "filename": "dv-plugin-sync-0.1.0.zip",
         "sizeBytes": 58888,
         "src": "packages/dv-plugin-sync-0.1.0.zip"
+      }
+    },
+    {
+      "id": "dv-plugin-sync-debug",
+      "name": "Dataverse Plugin Sync (Unminified / Debug)",
+      "publisher": "strolia-davis",
+      "version": "0.1.0-debug",
+      "vscodeEngine": "^1.95.0",
+      "updatedAt": "2026-12-14",
+      "description": "Unminified debug build of Dataverse Plugin Sync with inline sourcemaps and full TypeScript src/ included for local debugging and editing.",
+      "tags": ["Dataverse", "Debug", "Unminified", "Source Included"],
+      "vsix": {
+        "filename": "dv-plugin-sync-0.1.0-debug.vsix",
+        "sizeBytes": 358072,
+        "src": "packages/dv-plugin-sync-0.1.0-debug.vsix"
+      },
+      "zip": {
+        "filename": "dv-plugin-sync-0.1.0-debug.zip",
+        "sizeBytes": 353001,
+        "src": "packages/dv-plugin-sync-0.1.0-debug.zip"
       }
     }
   ]
