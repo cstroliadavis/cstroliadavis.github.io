@@ -1,45 +1,31 @@
 {
-  "pluginCount": 2,
-  "updatedAt": "2026-12-14",
+  "pluginCount": 1,
+  "updatedAt": "2026-12-22",
   "plugins": [
     {
       "id": "dv-plugin-sync",
       "name": "Dataverse Plugin Sync",
       "publisher": "strolia-davis",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "vscodeEngine": "^1.95.0",
-      "updatedAt": "2026-12-13",
-      "description": "Declarative YAML/JSON plugin registration, dry-run Diff & Apply, and safe DLL/NuPkg updates for Microsoft Dataverse.",
-      "tags": ["Dataverse", "Power Platform", "YAML", "JSON"],
+      "updatedAt": "2026-12-22",
+      "description": "Declarative YAML/JSON plugin registration, multi-environment explorer & comparison, YAML syntax highlighting, automatic backups on unregister, and XrmToolBox-style DLL/NuPkg updates for Microsoft Dataverse. Built unminified with inline sourcemaps and full TypeScript src/ included for ad-hoc debugging.",
+      "tags": [
+        "Dataverse",
+        "Power Platform",
+        "YAML",
+        "Unminified",
+        "Source Included"
+      ],
       "vsix": {
-        "filename": "dv-plugin-sync-0.1.0.vsix",
-        "sizeBytes": 59535,
-        "src": "packages/dv-plugin-sync-0.1.0.vsix"
+        "filename": "dv-plugin-sync-0.2.0.vsix",
+        "sizeBytes": 412770,
+        "src": "packages/dv-plugin-sync-0.2.0.vsix"
       },
       "zip": {
-        "filename": "dv-plugin-sync-0.1.0.zip",
-        "sizeBytes": 58888,
-        "src": "packages/dv-plugin-sync-0.1.0.zip"
-      }
-    },
-    {
-      "id": "dv-plugin-sync-debug",
-      "name": "Dataverse Plugin Sync (Unminified / Debug)",
-      "publisher": "strolia-davis",
-      "version": "0.1.0-debug",
-      "vscodeEngine": "^1.95.0",
-      "updatedAt": "2026-12-14",
-      "description": "Unminified debug build of Dataverse Plugin Sync with inline sourcemaps and full TypeScript src/ included for local debugging and editing.",
-      "tags": ["Dataverse", "Debug", "Unminified", "Source Included"],
-      "vsix": {
-        "filename": "dv-plugin-sync-0.1.0-debug.vsix",
-        "sizeBytes": 358072,
-        "src": "packages/dv-plugin-sync-0.1.0-debug.vsix"
-      },
-      "zip": {
-        "filename": "dv-plugin-sync-0.1.0-debug.zip",
-        "sizeBytes": 353001,
-        "src": "packages/dv-plugin-sync-0.1.0-debug.zip"
+        "filename": "dv-plugin-sync-0.2.0.zip",
+        "sizeBytes": 410988,
+        "src": "packages/dv-plugin-sync-0.2.0.zip"
       }
     }
   ]
