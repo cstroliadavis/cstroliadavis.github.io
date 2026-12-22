@@ -168,7 +168,7 @@ function createPluginsApp() {
   async function init() {
     bindEvents();
     try {
-      const resp = await fetch('manifest.json');
+      const resp = await fetch('manifest.json', { cache: 'no-store' });
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       _.manifest = await resp.json();
       render();
