@@ -20,12 +20,12 @@
       ],
       "vsix": {
         "filename": "dv-plugin-sync-0.4.0.vsix",
-        "sizeBytes": 76977,
+        "sizeBytes": 77661,
         "src": "packages/dv-plugin-sync-0.4.0.vsix"
       },
       "zip": {
         "filename": "dv-plugin-sync-0.4.0.zip",
-        "sizeBytes": 76837,
+        "sizeBytes": 77526,
         "src": "packages/dv-plugin-sync-0.4.0.zip"
       }
     },
@@ -48,12 +48,12 @@
       ],
       "vsix": {
         "filename": "dv-plugin-sync-0.4.0-debug.vsix",
-        "sizeBytes": 468223,
+        "sizeBytes": 472337,
         "src": "packages/dv-plugin-sync-0.4.0-debug.vsix"
       },
       "zip": {
         "filename": "dv-plugin-sync-0.4.0-debug.zip",
-        "sizeBytes": 464943,
+        "sizeBytes": 469059,
         "src": "packages/dv-plugin-sync-0.4.0-debug.zip"
       }
     }
