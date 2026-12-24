@@ -1,6 +1,6 @@
 {
   "pluginCount": 2,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "plugins": [
     {
       "id": "dv-plugin-sync",
@@ -8,7 +8,7 @@
       "publisher": "strolia-davis",
       "version": "0.4.0",
       "vscodeEngine": "^1.95.0",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-24",
       "description": "Declarative YAML/JSON plugin registration, multi-environment explorer & comparison, full environment backup & partial restore, solution membership management, and XrmToolBox-style DLL/NuPkg updates for Microsoft Dataverse. Production build (minified for smaller footprint and faster load).",
       "tags": [
         "Dataverse",
@@ -20,12 +20,12 @@
       ],
       "vsix": {
         "filename": "dv-plugin-sync-0.4.0.vsix",
-        "sizeBytes": 74943,
+        "sizeBytes": 75252,
         "src": "packages/dv-plugin-sync-0.4.0.vsix"
       },
       "zip": {
         "filename": "dv-plugin-sync-0.4.0.zip",
-        "sizeBytes": 74799,
+        "sizeBytes": 75105,
         "src": "packages/dv-plugin-sync-0.4.0.zip"
       }
     },
@@ -35,7 +35,7 @@
       "publisher": "strolia-davis",
       "version": "0.4.0",
       "vscodeEngine": "^1.95.0",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-24",
       "description": "Declarative YAML/JSON plugin registration, multi-environment explorer & comparison, full environment backup & partial restore, solution membership management, and XrmToolBox-style DLL/NuPkg updates for Microsoft Dataverse. Debug build (unminified with inline sourcemaps and TypeScript src/ included for troubleshooting).",
       "tags": [
         "Dataverse",
@@ -48,12 +48,12 @@
       ],
       "vsix": {
         "filename": "dv-plugin-sync-0.4.0-debug.vsix",
-        "sizeBytes": 445907,
+        "sizeBytes": 450169,
         "src": "packages/dv-plugin-sync-0.4.0-debug.vsix"
       },
       "zip": {
         "filename": "dv-plugin-sync-0.4.0-debug.zip",
-        "sizeBytes": 443078,
+        "sizeBytes": 447249,
         "src": "packages/dv-plugin-sync-0.4.0-debug.zip"
       }
     }
