@@ -43,17 +43,17 @@
         "Unminified"
       ],
       "updatedAt": "2026-12-30",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "vscodeEngine": "^1.95.0",
       "vsix": {
-        "filename": "dv-plugin-sync-0.4.2-debug.vsix",
-        "sizeBytes": 574752,
-        "src": "packages/dv-plugin-sync-0.4.2-debug.vsix"
+        "filename": "dv-plugin-sync-0.4.3-debug.vsix",
+        "sizeBytes": 582020,
+        "src": "packages/dv-plugin-sync-0.4.3-debug.vsix"
       },
       "zip": {
-        "filename": "dv-plugin-sync-0.4.2-debug.zip",
-        "sizeBytes": 570667,
-        "src": "packages/dv-plugin-sync-0.4.2-debug.zip"
+        "filename": "dv-plugin-sync-0.4.3-debug.zip",
+        "sizeBytes": 577537,
+        "src": "packages/dv-plugin-sync-0.4.3-debug.zip"
       }
     }
   ],
