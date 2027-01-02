@@ -37,11 +37,11 @@
       ],
       "updatedAt": "2027-01-02",
       "variant": "unminified",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "zip": {
-        "filename": "pp-chrome-tools-0.1.0-debug.zip",
-        "sizeBytes": 734658,
-        "src": "packages/pp-chrome-tools-0.1.0-debug.zip"
+        "filename": "pp-chrome-tools-0.1.1-debug.zip",
+        "sizeBytes": 437060,
+        "src": "packages/pp-chrome-tools-0.1.1-debug.zip"
       }
     }
   ],
