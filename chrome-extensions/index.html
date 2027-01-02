@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Chrome Extensions — Downloads</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="ce-header">
+      <div class="ce-header-inner">
+        <div class="ce-title-row">
+          <h1 id="page-title" class="ce-title">Chrome Extensions</h1>
+          <span id="page-stats" class="ce-stats"></span>
+        </div>
+        <div id="toolbar" class="ce-toolbar">
+          <input
+            id="search-input"
+            class="ce-search"
+
+            aria-label="Filter extensions"
+            placeholder="Filter extensions..."
+            type="search"
+          />
+        </div>
+      </div>
+    </header>
+
+    <main class="ce-main">
+      <section class="ce-guide" aria-labelledby="install-guide-title">
+        <h2 id="install-guide-title" class="ce-guide-title">
+          How to Install (Not on the Chrome Web Store)
+        </h2>
+
+        <div class="ce-guide-grid">
+          <article class="ce-guide-step">
+            <h3 class="ce-guide-subtitle">Recommended: Load Unpacked (<code>.zip</code>)</h3>
+            <ol class="ce-steps">
+              <li>
+                Choose either the <strong>Minified</strong> production build (smaller, faster)
+                or the <strong>Unminified / Debug</strong> build (includes inline sourcemaps and
+                <code>src/</code>) and click <strong>Download .zip</strong>.
+              </li>
+              <li>Extract the downloaded <code>.zip</code> archive to a permanent folder.</li>
+              <li>
+                Open <code>chrome://extensions</code> in Google Chrome and toggle
+                <strong>Developer mode</strong> on in the top-right corner.
+              </li>
+              <li>
+                Click <strong>Load unpacked</strong> and select the extracted folder containing
+                <code>manifest.json</code>.
+              </li>
+              <li>
+                To update later, extract the new <code>.zip</code> over that folder (or point to
+                the new folder) and click the reload icon on the extension card.
+              </li>
+            </ol>
+          </article>
+
+          <article class="ce-guide-step">
+            <h3 class="ce-guide-subtitle">Packed Builds (<code>.crx</code>)</h3>
+            <p class="ce-guide-text">
+              When a signed CRX3 <code>.crx</code> build is published (requires the
+              <code>CRX_PRIVATE_KEY</code> release secret), its download button appears on the
+              card below.
+            </p>
+            <p class="ce-guide-text">
+              Note: Modern desktop Chrome blocks dragging off-store <code>.crx</code> files directly
+              onto <code>chrome://extensions</code> unless deployed via enterprise policy
+              (<code>ExtensionInstallAllowlist</code> / managed self-hosting). For personal
+              installs, extract the <code>.zip</code> and use <strong>Load unpacked</strong>.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <div id="app-root" aria-live="polite">
+        <p class="ce-status">Loading extensions&hellip;</p>
+      </div>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

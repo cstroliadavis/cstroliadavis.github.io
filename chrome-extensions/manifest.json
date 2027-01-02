@@ -1,0 +1,49 @@
+{
+  "extensionCount": 2,
+  "extensions": [
+    {
+      "id": "pp-chrome-tools",
+      "name": "Power Platform Chrome Tools",
+      "description": "Manifest V3 Chrome Side Panel extension for inspecting and managing Power Apps and Microsoft Dataverse environments directly in the browser. Minified production build for smaller footprint and faster load.",
+      "minChromeVersion": "138",
+      "tags": [
+        "Dataverse",
+        "Power Apps",
+        "MV3",
+        "React 19",
+        "Minified"
+      ],
+      "updatedAt": "2027-01-02",
+      "variant": "minified",
+      "version": "0.1.0",
+      "zip": {
+        "filename": "pp-chrome-tools-0.1.0.zip",
+        "sizeBytes": 136008,
+        "src": "packages/pp-chrome-tools-0.1.0.zip"
+      }
+    },
+    {
+      "id": "pp-chrome-tools-debug",
+      "name": "Power Platform Chrome Tools (Unminified / Debug)",
+      "description": "Manifest V3 Chrome Side Panel extension for inspecting and managing Power Apps and Microsoft Dataverse environments directly in the browser. Unminified debug build with inline sourcemaps and TypeScript src/.",
+      "minChromeVersion": "138",
+      "tags": [
+        "Dataverse",
+        "Power Apps",
+        "MV3",
+        "React 19",
+        "Unminified",
+        "Debug"
+      ],
+      "updatedAt": "2027-01-02",
+      "variant": "unminified",
+      "version": "0.1.0",
+      "zip": {
+        "filename": "pp-chrome-tools-0.1.0-debug.zip",
+        "sizeBytes": 734658,
+        "src": "packages/pp-chrome-tools-0.1.0-debug.zip"
+      }
+    }
+  ],
+  "updatedAt": "2027-01-02"
+}
