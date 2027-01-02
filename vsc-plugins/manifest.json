@@ -42,20 +42,20 @@
         "Debug",
         "Unminified"
       ],
-      "updatedAt": "2027-01-01",
-      "version": "0.4.7",
+      "updatedAt": "2027-01-02",
+      "version": "0.4.8",
       "vscodeEngine": "^1.95.0",
       "vsix": {
-        "filename": "dv-plugin-sync-0.4.7-debug.vsix",
-        "sizeBytes": 631192,
-        "src": "packages/dv-plugin-sync-0.4.7-debug.vsix"
+        "filename": "dv-plugin-sync-0.4.8-debug.vsix",
+        "sizeBytes": 763370,
+        "src": "packages/dv-plugin-sync-0.4.8-debug.vsix"
       },
       "zip": {
-        "filename": "dv-plugin-sync-0.4.7-debug.zip",
-        "sizeBytes": 626240,
-        "src": "packages/dv-plugin-sync-0.4.7-debug.zip"
+        "filename": "dv-plugin-sync-0.4.8-debug.zip",
+        "sizeBytes": 757438,
+        "src": "packages/dv-plugin-sync-0.4.8-debug.zip"
       }
     }
   ],
-  "updatedAt": "2027-01-01"
+  "updatedAt": "2027-01-02"
 }
